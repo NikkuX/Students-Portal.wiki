@@ -20,7 +20,7 @@ In this you have Four categories which contain further sub categories:
  C> Conversions
    1. Celsius to Fahrenheit
    2. Fahrenheit to Celsius
-   3. Date to Day      // this one is my favourite. Just give any date and it will tell you the day of that date.
+   3. Date to Day      //Just give any date and it will tell you the day of that date.
 
  D> My Corner
    1. Tic Tac To
