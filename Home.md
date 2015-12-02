@@ -4,8 +4,11 @@ This code runs in turbo c++ or Dos Box.
 In this you have Four categories which contain further sub categories:
 
  A> Calculations
-
-   1.Normal Calculator  2.Scientific Calculator  3.Area Calculator  4.Tables  5.Factorial calculator
+   1.Normal Calculator
+   2.Scientific Calculator
+   3.Area Calculator
+   4.Tables
+   5.Factorial calculator
 
  B> Number System Conversion
    1. Binary to Decimal
