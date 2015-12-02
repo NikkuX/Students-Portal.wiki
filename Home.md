@@ -6,14 +6,14 @@ In this you have Four categories which contain further sub categories:
    1. Normal Calculator 
    2. Scientific Calculator
    3. Area Calculator
-   4. 
-   5. 
+   4. Tables
+   5. Factorial calculator
  B>Number System Conversion
-   1. 
-   2.
-   3. 
-   4. 
-   5. 
+   1. Binary to Decimal
+   2. Octal to Decimal
+   3. Decimal to Binary
+   4. Decimal to Octal
+   5. Decimal to Hexa
  C>Conversions
    1. 
    2.
